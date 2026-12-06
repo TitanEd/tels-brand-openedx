@@ -23,7 +23,7 @@ const messages = defineMessages({
   },
 
   // Cards
-  codeName: { id: 'design-tokens.themes.code.name', defaultMessage: 'Code theme', description: 'Name of the theme with the values of the token files.' },
+  codeName: { id: 'design-tokens.themes.code.name', defaultMessage: 'TitanEd Orbit', description: 'Name of the built-in theme (the values of the token files). A product name: keep it as is.' },
   codeText: {
     id: 'design-tokens.themes.code.text',
     defaultMessage: 'The values written in the token files (paragon/tokens/src), without saved changes.',
