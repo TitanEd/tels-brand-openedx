@@ -3799,9 +3799,9 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
 .learning-header > .container-xl,
 .learning-header > .container-xl.py-2 {
   max-width: none !important;
-  width: 100% !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
   padding-left: 0 !important;
   padding-right: 0 !important;
   padding-top: 0 !important;
@@ -3813,8 +3813,8 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
 #root header.site-header-mobile .logo img,
 #root header.learning-header .logo img,
 #root header > nav .logo img {
-  height: 60px !important;
-  width: auto !important;
+  height: 60px;
+  width: auto;
 }
 
 #root header .logo {
@@ -3828,15 +3828,15 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
 #root header > nav .logo,
 #root .studio-header .logo,
 #root .studio-header img.logo {
-  padding: 0.6rem 0 !important;
+  padding: 0.6rem 0;
 }
 
 #root .site-header-desktop .nav-container .nav .nav-link,
 #root .site-header-mobile .nav-container .nav .nav-link {
-  padding-top: 0.6rem !important;
-  padding-bottom: 0.6rem !important;
-  font-size: 1rem !important;
-  line-height: 1.5rem !important;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
 }
 
 #root header.site-header-desktop .main-nav,
@@ -3945,20 +3945,20 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
 #root .studio-header #user-dropdown-menu.btn,
 #root .studio-header #user-dropdown-menu.dropdown-toggle,
 #root .studio-header .pgn__action-row > .nav #user-dropdown-menu {
-  box-sizing: border-box !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   gap: var(--pgn-spacing-spacer-2, 0.5rem);
-  min-height: var(--pgn-size-form-input-height-base) !important;
-  height: var(--pgn-size-form-input-height-base) !important;
-  max-height: var(--pgn-size-form-input-height-base) !important;
-  padding-top: 0 !important;
-  padding-bottom: 0 !important;
+  min-height: var(--pgn-size-form-input-height-base);
+  height: var(--pgn-size-form-input-height-base);
+  max-height: var(--pgn-size-form-input-height-base);
+  padding-top: 0;
+  padding-bottom: 0;
   padding-left: var(--pgn-spacing-btn-padding-x-base, 1rem) !important;
-  padding-right: var(--pgn-spacing-btn-padding-x-base, 1rem) !important;
-  font-size: var(--pgn-typography-btn-font-size-base, var(--pgn-typography-font-size-base)) !important;
-  line-height: 1 !important;
+  padding-right: var(--pgn-spacing-btn-padding-x-base, 1rem);
+  font-size: var(--pgn-typography-btn-font-size-base, var(--pgn-typography-font-size-base));
+  line-height: 1;
   border-radius: var(--pgn-size-btn-border-radius-base, var(--pgn-size-border-radius-base)) !important;
   border-width: var(--pgn-size-btn-border-width, 1px) !important;
   border-color: var(--pgn-color-btn-border-outline-primary, var(--pgn-color-primary-base)) !important;
@@ -4004,34 +4004,34 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
 #root .studio-header #user-dropdown-menu.dropdown-toggle,
 #root .studio-header #user-dropdown-menu.btn {
   position: relative;
-  flex-wrap: nowrap !important;
-  white-space: nowrap !important;
+  flex-wrap: nowrap;
+  white-space: nowrap;
 }
 #root .studio-header #user-dropdown-menu.dropdown-toggle::before,
 #root .studio-header #user-dropdown-menu.btn::before {
-  content: "" !important;
-  display: block !important;
-  position: static !important;
-  top: auto !important;
-  right: auto !important;
-  bottom: auto !important;
-  left: auto !important;
-  inset: auto !important;
-  transform: none !important;
-  float: none !important;
-  width: 1.25rem !important;
-  height: 1.25rem !important;
-  min-width: 1.25rem !important;
-  min-height: 1.25rem !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  flex: 0 0 1.25rem !important;
-  align-self: center !important;
+  content: "";
+  display: block;
+  position: static;
+  top: auto;
+  right: auto;
+  bottom: auto;
+  left: auto;
+  inset: auto;
+  transform: none;
+  float: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  min-width: 1.25rem;
+  min-height: 1.25rem;
+  margin: 0;
+  padding: 0;
+  flex: 0 0 1.25rem;
+  align-self: center;
   background-color: currentColor !important;
-  background-image: none !important;
+  background-image: none;
   border: 0 !important;
   border-radius: 0 !important;
-  box-shadow: none !important;
+  box-shadow: none;
   -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M4.10255106,18.1351061 C4.7170266,16.0581859 8.01891846,14.4720277 12,14.4720277 C15.9810815,14.4720277 19.2829734,16.0581859 19.8974489,18.1351061 C21.215206,16.4412566 22,14.3122775 22,12 C22,6.4771525 17.5228475,2 12,2 C6.4771525,2 2,6.4771525 2,12 C2,14.3122775 2.78479405,16.4412566 4.10255106,18.1351061 Z M12,24 C5.372583,24 0,18.627417 0,12 C0,5.372583 5.372583,0 12,0 C18.627417,0 24,5.372583 24,12 C24,18.627417 18.627417,24 12,24 Z M12,13 C9.790861,13 8,11.209139 8,9 C8,6.790861 9.790861,5 12,5 C14.209139,5 16,6.790861 16,9 C16,11.209139 14.209139,13 12,13 Z'/%3E%3C/svg%3E");
   mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M4.10255106,18.1351061 C4.7170266,16.0581859 8.01891846,14.4720277 12,14.4720277 C15.9810815,14.4720277 19.2829734,16.0581859 19.8974489,18.1351061 C21.215206,16.4412566 22,14.3122775 22,12 C22,6.4771525 17.5228475,2 12,2 C6.4771525,2 2,6.4771525 2,12 C2,14.3122775 2.78479405,16.4412566 4.10255106,18.1351061 Z M12,24 C5.372583,24 0,18.627417 0,12 C0,5.372583 5.372583,0 12,0 C18.627417,0 24,5.372583 24,12 C24,18.627417 18.627417,24 12,24 Z M12,13 C9.790861,13 8,11.209139 8,9 C8,6.790861 9.790861,5 12,5 C14.209139,5 16,6.790861 16,9 C16,11.209139 14.209139,13 12,13 Z'/%3E%3C/svg%3E");
   -webkit-mask-size: contain;
@@ -4043,55 +4043,55 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
 }
 #root .studio-header #user-dropdown-menu.dropdown-toggle::after,
 #root .studio-header #user-dropdown-menu.btn::after {
-  content: "" !important;
-  display: inline-block !important;
-  position: relative !important;
-  top: -0.05rem !important;
-  right: auto !important;
-  bottom: auto !important;
-  left: auto !important;
-  width: 0.45rem !important;
-  height: 0.45rem !important;
-  margin: 0 0 0 0.5em !important;
-  margin-inline-start: 0.5em !important;
-  padding: 0 !important;
+  content: "";
+  display: inline-block;
+  position: relative;
+  top: -0.05rem;
+  right: auto;
+  bottom: auto;
+  left: auto;
+  width: 0.45rem;
+  height: 0.45rem;
+  margin: 0 0 0 0.5em;
+  margin-inline-start: 0.5em;
+  padding: 0;
   flex-shrink: 0;
-  align-self: center !important;
-  vertical-align: middle !important;
+  align-self: center;
+  vertical-align: middle;
   border: 0 !important;
   border-style: solid !important;
   border-width: 0.15rem 0.15rem 0 0 !important;
   border-color: currentColor !important;
   background: transparent !important;
-  transform: rotate(135deg) !important;
+  transform: rotate(135deg);
 }
 
 #root .studio-header #user-dropdown-menu .pgn__avatar,
 #root .studio-header #user-dropdown-menu .avatar,
 #root .studio-header #user-dropdown-menu img[data-testid=avatar-image],
 #root .studio-header #user-dropdown-menu img[data-testid=avatar-icon] {
-  display: none !important;
-  visibility: hidden !important;
-  width: 0 !important;
-  height: 0 !important;
+  display: none;
+  visibility: hidden;
+  width: 0;
+  height: 0;
   margin: 0 !important;
-  padding: 0 !important;
+  padding: 0;
   border: 0 !important;
-  position: static !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
+  position: static;
+  opacity: 0;
+  pointer-events: none;
 }
 
 #root .studio-header #user-dropdown-menu.dropdown-toggle[aria-expanded=true]::before,
 #root .studio-header #user-dropdown-menu.btn.show::before,
 #root .studio-header .dropdown.show #user-dropdown-menu::before {
-  position: static !important;
+  position: static;
 }
 #root .studio-header #user-dropdown-menu.dropdown-toggle[aria-expanded=true]::after,
 #root .studio-header #user-dropdown-menu.btn.show::after,
 #root .studio-header .dropdown.show #user-dropdown-menu::after {
-  transform: rotate(135deg) !important;
-  top: -0.05rem !important;
+  transform: rotate(135deg);
+  top: -0.05rem;
 }
 
 #root header.learning-header .user-dropdown .dropdown-toggle .svg-inline--fa,
@@ -4149,14 +4149,14 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
 
 #root header .user-dropdown .dropdown-toggle .fa-lg,
 #root header .user-dropdown .btn .fa-lg {
-  font-size: 1rem !important;
-  line-height: 1 !important;
-  vertical-align: middle !important;
+  font-size: 1rem;
+  line-height: 1;
+  vertical-align: middle;
 }
 
 #root header .menu-trigger > svg {
-  width: 0.75rem !important;
-  height: 0.75rem !important;
+  width: 0.75rem;
+  height: 0.75rem;
   flex-shrink: 0;
   color: inherit !important;
   margin-left: var(--pgn-spacing-spacer-1, 0.25rem);
@@ -4164,7 +4164,7 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
 
 #root header.learning-header .user-dropdown .dropdown-toggle .d-md-inline,
 #root header .user-dropdown .dropdown-toggle span[data-hj-suppress] {
-  display: inline !important;
+  display: inline;
 }
 
 #root header .indigo-header-controls {
@@ -4179,7 +4179,7 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
 #root header .pgn__dropdown.user-dropdown {
   display: inline-flex;
   align-items: center;
-  margin-left: var(--pgn-spacing-spacer-3, 1rem) !important;
+  margin-left: var(--pgn-spacing-spacer-3, 1rem);
 }
 
 #root header.learning-header > .container-xl > a.text-gray-700,
@@ -4189,11 +4189,11 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
   min-height: var(--pgn-size-form-input-height-base);
   height: var(--pgn-size-form-input-height-base);
   padding: 0 var(--pgn-spacing-spacer-2, 0.5rem);
-  margin: 0 !important;
-  font-size: var(--pgn-typography-btn-font-size-base, var(--pgn-typography-font-size-base)) !important;
-  line-height: 1 !important;
-  color: var(--pgn-color-link-base, var(--pgn-color-primary-base)) !important;
-  text-decoration: none !important;
+  margin: 0;
+  font-size: var(--pgn-typography-btn-font-size-base, var(--pgn-typography-font-size-base));
+  line-height: 1;
+  color: var(--pgn-color-link-base, var(--pgn-color-primary-base));
+  text-decoration: none;
 }
 #root header.learning-header > .container-xl > a.text-gray-700:hover, #root header.learning-header > .container-xl > a.text-gray-700:focus,
 #root header.learning-header a.text-gray-700:hover,
@@ -4252,7 +4252,7 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
   justify-content: center;
   width: 1.125rem;
   height: 1.125rem;
-  color: var(--pgn-color-primary-base) !important;
+  color: var(--pgn-color-primary-base);
 }
 #root header .theme-toggle-button .light-theme-icon .pgn__icon,
 #root header .theme-toggle-button .light-theme-icon svg,
@@ -4260,9 +4260,9 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
 #root header .theme-toggle-button .dark-theme-icon svg,
 #root header .indigo-theme-toggle__icon .pgn__icon,
 #root header .indigo-theme-toggle__icon svg {
-  width: 1.125rem !important;
-  height: 1.125rem !important;
-  color: inherit !important;
+  width: 1.125rem;
+  height: 1.125rem;
+  color: inherit;
   fill: currentColor;
 }
 
@@ -4273,7 +4273,7 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
   display: inline-block;
   width: 2.75rem;
   height: 1.5rem;
-  margin: 0 !important;
+  margin: 0;
   cursor: pointer;
   flex-shrink: 0;
 }
@@ -4283,14 +4283,14 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
 #root header .indigo-theme-toggle__switch input,
 #root header #theme-toggle-checkbox,
 #root header #indigo-theme-toggle-input {
-  position: absolute !important;
-  opacity: 0 !important;
-  width: 0 !important;
-  height: 0 !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  appearance: none !important;
-  -webkit-appearance: none !important;
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  margin: 0;
+  padding: 0;
+  appearance: none;
+  -webkit-appearance: none;
   pointer-events: none;
 }
 
@@ -4300,7 +4300,7 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
   position: absolute;
   inset: 0;
   cursor: pointer;
-  background-color: var(--pgn-color-gray-300, #adadad) !important;
+  background-color: var(--pgn-color-gray-300, #adadad);
   border-radius: var(--pgn-size-rounded-pill, 50rem) !important;
   transition: background-color 0.2s ease;
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--pgn-color-black, #000) 8%, transparent);
@@ -4315,7 +4315,7 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
   left: 0.175rem;
   top: 50%;
   transform: translateY(-50%);
-  background-color: var(--pgn-color-white, #fff) !important;
+  background-color: var(--pgn-color-white, #fff);
   border-radius: 50%;
   box-shadow: 0 1px 3px color-mix(in srgb, var(--pgn-color-black, #000) 25%, transparent);
   transition: transform 0.2s ease;
@@ -4325,7 +4325,7 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
 #root header .theme-toggle-button .toggle-switch input:checked + .slider,
 #root header .theme-toggle-button input:checked + .slider,
 #root header .indigo-theme-toggle__switch input:checked + .indigo-theme-toggle__slider {
-  background-color: var(--pgn-color-primary-base) !important;
+  background-color: var(--pgn-color-primary-base);
 }
 
 #root header .theme-toggle-button .switch input:checked + .slider::before,
@@ -4351,15 +4351,15 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
 [data-paragon-theme-variant=dark] #root header .theme-toggle-button .light-theme-icon,
 [data-paragon-theme-variant=dark] #root header .theme-toggle-button .dark-theme-icon,
 [data-paragon-theme-variant=dark] #root header .indigo-theme-toggle__icon {
-  color: var(--pgn-color-text-base) !important;
+  color: var(--pgn-color-text-base);
 }
 [data-paragon-theme-variant=dark] #root header .theme-toggle-button .slider,
 [data-paragon-theme-variant=dark] #root header .indigo-theme-toggle__slider {
-  background-color: var(--pgn-color-gray-500, #707070) !important;
+  background-color: var(--pgn-color-gray-500, #707070);
 }
 [data-paragon-theme-variant=dark] #root header .theme-toggle-button input:checked + .slider,
 [data-paragon-theme-variant=dark] #root header .indigo-theme-toggle__switch input:checked + .indigo-theme-toggle__slider {
-  background-color: var(--pgn-color-primary-base) !important;
+  background-color: var(--pgn-color-primary-base);
 }
 
 .tels-header-extras .notification-button.btn-icon,
@@ -4367,7 +4367,7 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
   --btn-icon-color: var(--pgn-color-icon-button-text-primary-base);
   width: 2.75rem;
   height: 2.75rem;
-  color: var(--pgn-color-icon-button-text-primary-base) !important;
+  color: var(--pgn-color-icon-button-text-primary-base);
   background-color: transparent;
 }
 .tels-header-extras .notification-button.btn-icon:hover:not(:disabled), .tels-header-extras .notification-button.btn-icon:focus:not(:disabled),
@@ -7873,13 +7873,13 @@ html.tels-custom-authn body.tels-custom-authn {
   background: var(--pgn-color-light-200);
 }
 html.tels-custom-authn body.tels-custom-authn .custom-logistration-container, html.tels-custom-authn body.tels-custom-authn .custom-forgot-password-container, html.tels-custom-authn body.tels-custom-authn .custom-reset-password-container {
-  display: grid !important;
+  display: grid;
   grid-template-columns: minmax(0, 1fr);
-  width: 100% !important;
-  max-width: none !important;
+  width: 100%;
+  max-width: none;
   min-height: 100vh;
-  margin: 0 !important;
-  padding: 0 !important;
+  margin: 0;
+  padding: 0;
   background: var(--pgn-color-light-200) !important;
   font-family: var(--pgn-typography-font-family-base);
 }
@@ -7966,15 +7966,15 @@ html.tels-custom-authn body.tels-custom-authn .tels-auth-panel__points .tels-aut
 html.tels-custom-authn body.tels-custom-authn .custom-logistration-container > .main-content,
 html.tels-custom-authn body.tels-custom-authn .forgot-password-form-wrapper,
 html.tels-custom-authn body.tels-custom-authn .reset-password-form-wrapper {
-  display: flex !important;
+  display: flex;
   align-items: center;
   justify-content: center;
-  width: 100% !important;
+  width: 100%;
   max-width: none !important;
   min-height: 100vh;
-  margin: 0 !important;
+  margin: 0;
   padding: 2.5rem 1rem !important;
-  background: transparent !important;
+  background: transparent;
 }
 @media (min-width: 576px) {
   html.tels-custom-authn body.tels-custom-authn .custom-logistration-container > .main-content,
@@ -7984,15 +7984,15 @@ html.tels-custom-authn body.tels-custom-authn .reset-password-form-wrapper {
   }
 }
 html.tels-custom-authn body.tels-custom-authn .login-centered-layout, html.tels-custom-authn body.tels-custom-authn .login-split-layout, html.tels-custom-authn body.tels-custom-authn .forgot-password-form-container, html.tels-custom-authn body.tels-custom-authn .reset-password-form-container {
-  display: block !important;
-  width: 100% !important;
-  max-width: 30rem !important;
-  margin: 0 auto !important;
-  padding: 2.5rem 2.25rem !important;
+  display: block;
+  width: 100%;
+  max-width: 30rem;
+  margin: 0 auto;
+  padding: 2.5rem 2.25rem;
   border: 1px solid var(--pgn-color-light-400) !important;
   border-radius: calc(var(--pgn-size-border-radius-lg) * 2) !important;
   background: var(--pgn-color-bg-base) !important;
-  box-shadow: var(--pgn-elevation-box-shadow-centered-2) !important;
+  box-shadow: var(--pgn-elevation-box-shadow-centered-2);
   color: var(--pgn-color-text-base);
   text-align: start;
 }
@@ -8011,37 +8011,37 @@ html.tels-custom-authn body.tels-custom-authn .traditional-login-section,
 html.tels-custom-authn body.tels-custom-authn .social-login-section,
 html.tels-custom-authn body.tels-custom-authn .registration-form {
   width: 100% !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-  background: transparent !important;
-  box-shadow: none !important;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
 }
 html.tels-custom-authn body.tels-custom-authn .logo-section {
-  display: flex !important;
-  justify-content: flex-start !important;
+  display: flex;
+  justify-content: flex-start;
   margin: 0 0 1.75rem !important;
-  padding: 0 !important;
+  padding: 0;
 }
 html.tels-custom-authn body.tels-custom-authn .logo-section .titan-logo img {
   display: block;
-  width: auto !important;
-  max-width: 12rem !important;
-  max-height: 3.5rem !important;
+  width: auto;
+  max-width: 12rem;
+  max-height: 3.5rem;
   object-fit: contain;
 }
 html.tels-custom-authn body.tels-custom-authn .main-heading,
 html.tels-custom-authn body.tels-custom-authn .forgot-password-title,
 html.tels-custom-authn body.tels-custom-authn .reset-password-title {
   margin: 0 0 0.5rem !important;
-  padding: 0 !important;
-  font-family: var(--pgn-typography-headings-font-family, var(--pgn-typography-font-family-base)) !important;
-  font-size: var(--pgn-typography-font-size-h3-base) !important;
-  font-weight: var(--pgn-typography-headings-font-weight, 700) !important;
-  line-height: var(--pgn-typography-headings-line-height, 1.25) !important;
-  color: var(--pgn-color-text-base) !important;
-  text-align: start !important;
+  padding: 0;
+  font-family: var(--pgn-typography-headings-font-family, var(--pgn-typography-font-family-base));
+  font-size: var(--pgn-typography-font-size-h3-base);
+  font-weight: var(--pgn-typography-headings-font-weight, 700);
+  line-height: var(--pgn-typography-headings-line-height, 1.25);
+  color: var(--pgn-color-text-base);
+  text-align: start;
 }
 @media (max-width: 575.98px) {
   html.tels-custom-authn body.tels-custom-authn .main-heading,
@@ -8054,40 +8054,40 @@ html.tels-custom-authn body.tels-custom-authn .section-heading,
 html.tels-custom-authn body.tels-custom-authn .forgot-password-instructions,
 html.tels-custom-authn body.tels-custom-authn .reset-password-instructions {
   margin: 0 0 1.75rem !important;
-  padding: 0 !important;
-  font-size: var(--pgn-typography-font-size-base) !important;
-  font-weight: var(--pgn-typography-font-weight-normal, 400) !important;
-  line-height: 1.5 !important;
-  color: var(--pgn-color-text-light) !important;
+  padding: 0;
+  font-size: var(--pgn-typography-font-size-base);
+  font-weight: var(--pgn-typography-font-weight-normal, 400);
+  line-height: 1.5;
+  color: var(--pgn-color-text-light);
   text-align: start !important;
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-group,
 html.tels-custom-authn body.tels-custom-authn .pgn__form-group .pgn__form-control-decorator-group,
 html.tels-custom-authn body.tels-custom-authn .pgn__form-group .form-control {
   width: 100% !important;
-  max-width: none !important;
+  max-width: none;
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-group {
   margin-block-end: 1.25rem !important;
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-label,
 html.tels-custom-authn body.tels-custom-authn .form-label {
-  margin-block-end: 0.5rem !important;
-  font-size: max(1rem, var(--pgn-typography-font-size-sm)) !important;
-  font-weight: var(--pgn-typography-font-weight-semi-bold, 600) !important;
-  color: var(--pgn-color-text-base) !important;
+  margin-block-end: 0.5rem;
+  font-size: max(1rem, var(--pgn-typography-font-size-sm));
+  font-weight: var(--pgn-typography-font-weight-semi-bold, 600);
+  color: var(--pgn-color-text-base);
 }
 html.tels-custom-authn body.tels-custom-authn .form-control {
-  height: var(--pgn-size-form-input-height-lg, 3rem) !important;
-  padding-block: 0 !important;
-  padding-inline: 1rem !important;
+  height: var(--pgn-size-form-input-height-lg, 3rem);
+  padding-block: 0;
+  padding-inline: 1rem;
   border: 1px solid var(--pgn-color-light-500) !important;
   border-radius: var(--pgn-size-form-input-radius-border-base) !important;
   background: var(--pgn-color-bg-base) !important;
-  font-family: var(--pgn-typography-font-family-base) !important;
-  font-size: max(1rem, var(--pgn-typography-form-input-font-size-base)) !important;
+  font-family: var(--pgn-typography-font-family-base);
+  font-size: max(1rem, var(--pgn-typography-form-input-font-size-base));
   color: var(--pgn-color-text-base) !important;
-  box-shadow: none !important;
+  box-shadow: none;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 html.tels-custom-authn body.tels-custom-authn .form-control::placeholder {
@@ -8103,7 +8103,7 @@ html.tels-custom-authn body.tels-custom-authn .form-control:focus {
   outline: none;
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-control-decorator-group.has-trailing-element .form-control {
-  padding-inline-end: 3rem !important;
+  padding-inline-end: 3rem;
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-control-decorator-trailing {
   inset-inline-end: 0.5rem;
@@ -8125,12 +8125,12 @@ html.tels-custom-authn body.tels-custom-authn .invalid-feedback,
 html.tels-custom-authn body.tels-custom-authn .pgn__form-checkbox,
 html.tels-custom-authn body.tels-custom-authn .pgn__form-checkbox-input + div,
 html.tels-custom-authn body.tels-custom-authn .form-check-label {
-  font-size: max(1rem, var(--pgn-typography-font-size-sm)) !important;
-  line-height: 1.45 !important;
+  font-size: max(1rem, var(--pgn-typography-font-size-sm));
+  line-height: 1.45;
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-text-default,
 html.tels-custom-authn body.tels-custom-authn .pgn__form-text-default span {
-  color: var(--pgn-color-text-light) !important;
+  color: var(--pgn-color-text-light);
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-text-invalid,
 html.tels-custom-authn body.tels-custom-authn .pgn__form-text-invalid span,
@@ -8142,22 +8142,22 @@ html.tels-custom-authn body.tels-custom-authn .register-button,
 html.tels-custom-authn body.tels-custom-authn #register-user,
 html.tels-custom-authn body.tels-custom-authn .forgot-password--button,
 html.tels-custom-authn body.tels-custom-authn .reset-password--button {
-  display: inline-flex !important;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   width: 100% !important;
-  min-height: var(--pgn-size-form-input-height-lg, 3rem) !important;
+  min-height: var(--pgn-size-form-input-height-lg, 3rem);
   margin: 0.25rem 0 0 !important;
   padding: var(--pgn-spacing-btn-padding-y-base) var(--pgn-spacing-btn-padding-x-base) !important;
   border: var(--pgn-size-btn-border-width, 1px) solid var(--pgn-color-primary-base) !important;
   border-radius: var(--pgn-size-btn-border-radius-base) !important;
   background: var(--pgn-color-primary-base) !important;
-  color: var(--pgn-color-text-inverse) !important;
-  font-family: var(--pgn-typography-btn-font-family, var(--pgn-typography-font-family-base)) !important;
-  font-size: max(1rem, var(--pgn-typography-btn-font-size-base)) !important;
-  font-weight: var(--pgn-typography-btn-font-weight, 600) !important;
-  line-height: var(--pgn-typography-btn-line-height-base, 1.5) !important;
-  box-shadow: none !important;
+  color: var(--pgn-color-text-inverse);
+  font-family: var(--pgn-typography-btn-font-family, var(--pgn-typography-font-family-base));
+  font-size: max(1rem, var(--pgn-typography-btn-font-size-base));
+  font-weight: var(--pgn-typography-btn-font-weight, 600);
+  line-height: var(--pgn-typography-btn-line-height-base, 1.5);
+  box-shadow: none;
 }
 html.tels-custom-authn body.tels-custom-authn .login-btn:hover, html.tels-custom-authn body.tels-custom-authn .login-btn:focus-visible,
 html.tels-custom-authn body.tels-custom-authn .register-button:hover,
@@ -8180,33 +8180,33 @@ html.tels-custom-authn body.tels-custom-authn .reset-password--button:focus-visi
   outline: none;
 }
 html.tels-custom-authn body.tels-custom-authn .forgot-password-link {
-  display: block !important;
-  margin: 1.25rem 0 0 !important;
-  font-size: var(--pgn-typography-font-size-base) !important;
-  font-weight: var(--pgn-typography-font-weight-semi-bold, 600) !important;
-  text-align: center !important;
-  color: var(--pgn-color-link-base, var(--pgn-color-primary-base)) !important;
+  display: block;
+  margin: 1.25rem 0 0;
+  font-size: var(--pgn-typography-font-size-base);
+  font-weight: var(--pgn-typography-font-weight-semi-bold, 600);
+  text-align: center;
+  color: var(--pgn-color-link-base, var(--pgn-color-primary-base));
 }
 html.tels-custom-authn body.tels-custom-authn .signup-text,
 html.tels-custom-authn body.tels-custom-authn .help-text,
 html.tels-custom-authn body.tels-custom-authn .support-info,
 html.tels-custom-authn body.tels-custom-authn .support-info span {
-  font-size: var(--pgn-typography-font-size-base) !important;
-  color: var(--pgn-color-text-light) !important;
+  font-size: var(--pgn-typography-font-size-base);
+  color: var(--pgn-color-text-light);
 }
 html.tels-custom-authn body.tels-custom-authn .signup-link,
 html.tels-custom-authn body.tels-custom-authn .help-link,
 html.tels-custom-authn body.tels-custom-authn .support-info a {
-  display: inline !important;
-  padding: 0 !important;
-  margin: 0 !important;
+  display: inline;
+  padding: 0;
+  margin: 0;
   border: 0 !important;
-  vertical-align: baseline !important;
-  font-size: var(--pgn-typography-font-size-base) !important;
-  font-weight: var(--pgn-typography-font-weight-semi-bold, 600) !important;
+  vertical-align: baseline;
+  font-size: var(--pgn-typography-font-size-base);
+  font-weight: var(--pgn-typography-font-weight-semi-bold, 600);
   color: var(--pgn-color-link-base, var(--pgn-color-primary-base)) !important;
   text-decoration: none !important;
-  box-shadow: none !important;
+  box-shadow: none;
 }
 html.tels-custom-authn body.tels-custom-authn .signup-link:hover,
 html.tels-custom-authn body.tels-custom-authn .help-link:hover,
@@ -8223,28 +8223,28 @@ html.tels-custom-authn body.tels-custom-authn .help-section {
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.375rem;
-  margin-block-start: 1.75rem !important;
+  margin-block-start: 1.75rem;
   padding-block-start: 1.5rem;
   border-block-start: 1px solid var(--pgn-color-light-400);
 }
 html.tels-custom-authn body.tels-custom-authn .support-info {
-  margin: 0.75rem 0 0 !important;
-  text-align: center !important;
+  margin: 0.75rem 0 0;
+  text-align: center;
 }
 html.tels-custom-authn body.tels-custom-authn .back-button-container {
-  margin: 0 0 1.25rem !important;
+  margin: 0 0 1.25rem;
 }
 html.tels-custom-authn body.tels-custom-authn .back-button {
-  display: inline-flex !important;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 2.5rem !important;
-  height: 2.5rem !important;
-  padding: 0 !important;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
   border: 1px solid var(--pgn-color-light-400) !important;
   border-radius: 50% !important;
   background: var(--pgn-color-bg-base) !important;
-  color: var(--pgn-color-text-base) !important;
+  color: var(--pgn-color-text-base);
 }
 html.tels-custom-authn body.tels-custom-authn .back-button:hover, html.tels-custom-authn body.tels-custom-authn .back-button:focus-visible {
   border-color: var(--pgn-color-primary-base) !important;
