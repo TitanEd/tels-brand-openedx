@@ -976,6 +976,7 @@
   --content-library-container-section-color-light: var(--pgn-color-primary-600);
   --content-library-container-section-color-light-focus: var(--pgn-color-primary-500);
   --content-library-container-section-color-dark: var(--pgn-color-primary-900);
+  --tels-tab-text: var(--pgn-color-primary-900);
 }
 /**
  * Do not edit directly, this file was auto-generated.
@@ -7764,6 +7765,11 @@ main[data-testid=main] > .py-4.container-fluid {
   box-sizing: border-box;
 }
 
+[data-paragon-theme-variant=dark],
+[data-theme=dark] {
+  --tels-tab-text: var(--pgn-color-primary-300);
+}
+
 .sidebar-container .sidebar .sidebar-btn .btn-label {
   font-size: max(1rem, var(--pgn-typography-btn-font-size-sm));
 }
@@ -7892,7 +7898,7 @@ html.tels-custom-authn body.tels-custom-authn .tels-auth-panel {
   padding: 2.75rem 3rem;
   overflow: hidden;
   color: var(--pgn-color-text-inverse, #fff);
-  background: linear-gradient(180deg, transparent 35%, color-mix(in srgb, #000 28%, transparent) 100%), radial-gradient(circle at 12% 14%, color-mix(in srgb, var(--pgn-color-text-inverse, #fff) 14%, transparent) 0 120px, transparent 121px), radial-gradient(circle at 92% 88%, color-mix(in srgb, var(--pgn-color-text-inverse, #fff) 8%, transparent) 0 240px, transparent 241px), radial-gradient(circle at 80% 8%, color-mix(in srgb, var(--pgn-color-text-inverse, #fff) 8%, transparent) 0 70px, transparent 71px), linear-gradient(155deg, var(--pgn-color-primary-500) 0%, var(--pgn-color-primary-base) 45%, var(--pgn-color-primary-800) 100%);
+  background: linear-gradient(180deg, transparent 35%, color-mix(in srgb, var(--pgn-color-black, #000) 28%, transparent) 100%), radial-gradient(circle at 12% 14%, color-mix(in srgb, var(--pgn-color-text-inverse, #fff) 14%, transparent) 0 120px, transparent 121px), radial-gradient(circle at 92% 88%, color-mix(in srgb, var(--pgn-color-text-inverse, #fff) 8%, transparent) 0 240px, transparent 241px), radial-gradient(circle at 80% 8%, color-mix(in srgb, var(--pgn-color-text-inverse, #fff) 8%, transparent) 0 70px, transparent 71px), linear-gradient(155deg, var(--pgn-color-primary-500) 0%, var(--pgn-color-primary-base) 45%, var(--pgn-color-primary-800) 100%);
 }
 @media (min-width: 992px) {
   html.tels-custom-authn body.tels-custom-authn .tels-auth-panel {
@@ -7907,8 +7913,8 @@ html.tels-custom-authn body.tels-custom-authn .tels-auth-panel__logo {
   max-height: 2.5rem;
   padding: 0.625rem 1rem;
   border-radius: var(--pgn-size-border-radius-lg);
-  background: #fff;
-  box-shadow: 0 0.5rem 1.5rem color-mix(in srgb, #000 18%, transparent);
+  background: var(--pgn-color-white, #fff);
+  box-shadow: 0 0.5rem 1.5rem color-mix(in srgb, var(--pgn-color-black, #000) 18%, transparent);
   object-fit: contain;
 }
 html.tels-custom-authn body.tels-custom-authn .tels-auth-panel__art {
@@ -9046,7 +9052,7 @@ html.tels-custom-authn body.tels-custom-authn .traditional-login-section .sectio
 .tels-custom-communications #courseTabsNavigation.course-tabs-navigation .nav-underline-tabs .nav-link,
 .tels-custom-communications #courseTabsNavigation.course-tabs-navigation .nav.flex-nowrap .nav-link,
 .tels-custom-communications #courseTabsNavigation.course-tabs-navigation a.nav-item.nav-link {
-  color: var(--pgn-color-primary-base) !important;
+  color: var(--tels-tab-text) !important;
   border: none !important;
   border-bottom: none !important;
   border-bottom-color: transparent !important;
@@ -9065,7 +9071,7 @@ html.tels-custom-authn body.tels-custom-authn .traditional-login-section .sectio
 .tels-custom-communications #courseTabsNavigation.course-tabs-navigation .nav.flex-nowrap .nav-link:focus,
 .tels-custom-communications #courseTabsNavigation.course-tabs-navigation a.nav-item.nav-link:hover,
 .tels-custom-communications #courseTabsNavigation.course-tabs-navigation a.nav-item.nav-link:focus {
-  color: var(--pgn-color-primary-base) !important;
+  color: var(--tels-tab-text) !important;
   background-color: transparent !important;
   background: transparent !important;
   border-radius: 0.5rem;
@@ -9081,10 +9087,10 @@ html.tels-custom-authn body.tels-custom-authn .traditional-login-section .sectio
   border-bottom-color: transparent !important;
   border-radius: 0.5rem;
   font-weight: 600;
-  color: var(--pgn-color-primary-base) !important;
+  color: var(--tels-tab-text) !important;
 }
 .tels-custom-communications #courseTabsNavigation.course-tabs-navigation .btn.btn-link.nav-link {
-  color: var(--pgn-color-primary-base) !important;
+  color: var(--tels-tab-text) !important;
   border: none !important;
   background-color: transparent !important;
 }
@@ -9227,7 +9233,7 @@ html.tels-custom-authn body.tels-custom-authn .traditional-login-section .sectio
 .tels-custom-discussions #courseTabsNavigation.course-tabs-navigation .nav-underline-tabs .nav-link,
 .tels-custom-discussions #courseTabsNavigation.course-tabs-navigation .nav.flex-nowrap .nav-link,
 .tels-custom-discussions #courseTabsNavigation.course-tabs-navigation a.nav-item.nav-link {
-  color: var(--pgn-color-primary-base) !important;
+  color: var(--tels-tab-text) !important;
   border: none !important;
   border-bottom: none !important;
   border-bottom-color: transparent !important;
@@ -9246,7 +9252,7 @@ html.tels-custom-authn body.tels-custom-authn .traditional-login-section .sectio
 .tels-custom-discussions #courseTabsNavigation.course-tabs-navigation .nav.flex-nowrap .nav-link:focus,
 .tels-custom-discussions #courseTabsNavigation.course-tabs-navigation a.nav-item.nav-link:hover,
 .tels-custom-discussions #courseTabsNavigation.course-tabs-navigation a.nav-item.nav-link:focus {
-  color: var(--pgn-color-primary-base) !important;
+  color: var(--tels-tab-text) !important;
   background-color: transparent !important;
   background: transparent !important;
   border-radius: 0.5rem;
@@ -9262,10 +9268,10 @@ html.tels-custom-authn body.tels-custom-authn .traditional-login-section .sectio
   border-bottom-color: transparent !important;
   border-radius: 0.5rem;
   font-weight: 600;
-  color: var(--pgn-color-primary-base) !important;
+  color: var(--tels-tab-text) !important;
 }
 .tels-custom-discussions #courseTabsNavigation.course-tabs-navigation .btn.btn-link.nav-link {
-  color: var(--pgn-color-primary-base) !important;
+  color: var(--tels-tab-text) !important;
   border: none !important;
   background-color: transparent !important;
 }
@@ -9867,7 +9873,7 @@ html.tels-custom-authn body.tels-custom-authn .traditional-login-section .sectio
 .tels-custom-learning .course-home-column #courseTabsNavigation.course-tabs-navigation .nav-underline-tabs .nav-link,
 .tels-custom-learning .course-home-column #courseTabsNavigation.course-tabs-navigation .nav.flex-nowrap .nav-link,
 .tels-custom-learning .course-home-column #courseTabsNavigation.course-tabs-navigation a.nav-item.nav-link {
-  color: var(--pgn-color-primary-base) !important;
+  color: var(--tels-tab-text) !important;
   border: none !important;
   border-bottom: none !important;
   border-bottom-color: transparent !important;
@@ -9886,7 +9892,7 @@ html.tels-custom-authn body.tels-custom-authn .traditional-login-section .sectio
 .tels-custom-learning .course-home-column #courseTabsNavigation.course-tabs-navigation .nav.flex-nowrap .nav-link:focus,
 .tels-custom-learning .course-home-column #courseTabsNavigation.course-tabs-navigation a.nav-item.nav-link:hover,
 .tels-custom-learning .course-home-column #courseTabsNavigation.course-tabs-navigation a.nav-item.nav-link:focus {
-  color: var(--pgn-color-primary-base) !important;
+  color: var(--tels-tab-text) !important;
   background-color: transparent !important;
   background: transparent !important;
   border-radius: 0.5rem;
@@ -9902,10 +9908,10 @@ html.tels-custom-authn body.tels-custom-authn .traditional-login-section .sectio
   border-bottom-color: transparent !important;
   border-radius: 0.5rem;
   font-weight: 600;
-  color: var(--pgn-color-primary-base) !important;
+  color: var(--tels-tab-text) !important;
 }
 .tels-custom-learning .course-home-column #courseTabsNavigation.course-tabs-navigation .btn.btn-link.nav-link {
-  color: var(--pgn-color-primary-base) !important;
+  color: var(--tels-tab-text) !important;
   border: none !important;
   background-color: transparent !important;
 }

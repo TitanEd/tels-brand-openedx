@@ -98,7 +98,7 @@ html.tels-custom-authn body.tels-custom-authn {
     overflow: hidden;
     color: var(--pgn-color-text-inverse, #fff);
     background:
-      linear-gradient(180deg, transparent 35%, color-mix(in srgb, #000 28%, transparent) 100%),
+      linear-gradient(180deg, transparent 35%, color-mix(in srgb, var(--pgn-color-black, #000) 28%, transparent) 100%),
       radial-gradient(circle at 12% 14%, #{$tels-auth-white-14} 0 120px, transparent 121px),
       radial-gradient(circle at 92% 88%, #{$tels-auth-white-08} 0 240px, transparent 241px),
       radial-gradient(circle at 80% 8%, #{$tels-auth-white-08} 0 70px, transparent 71px),
@@ -118,8 +118,8 @@ html.tels-custom-authn body.tels-custom-authn {
     max-height: 2.5rem;
     padding: 0.625rem 1rem;
     border-radius: var(--pgn-size-border-radius-lg);
-    background: #fff;
-    box-shadow: 0 0.5rem 1.5rem color-mix(in srgb, #000 18%, transparent);
+    background: var(--pgn-color-white, #fff);
+    box-shadow: 0 0.5rem 1.5rem color-mix(in srgb, var(--pgn-color-black, #000) 18%, transparent);
     object-fit: contain;
   }
 
