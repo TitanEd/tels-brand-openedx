@@ -7873,13 +7873,13 @@ html.tels-custom-authn body.tels-custom-authn {
   background: var(--pgn-color-light-200);
 }
 html.tels-custom-authn body.tels-custom-authn .custom-logistration-container, html.tels-custom-authn body.tels-custom-authn .custom-forgot-password-container, html.tels-custom-authn body.tels-custom-authn .custom-reset-password-container {
-  display: grid !important;
+  display: grid;
   grid-template-columns: minmax(0, 1fr);
-  width: 100% !important;
-  max-width: none !important;
+  width: 100%;
+  max-width: none;
   min-height: 100vh;
-  margin: 0 !important;
-  padding: 0 !important;
+  margin: 0;
+  padding: 0;
   background: var(--pgn-color-light-200) !important;
   font-family: var(--pgn-typography-font-family-base);
 }
@@ -7966,15 +7966,15 @@ html.tels-custom-authn body.tels-custom-authn .tels-auth-panel__points .tels-aut
 html.tels-custom-authn body.tels-custom-authn .custom-logistration-container > .main-content,
 html.tels-custom-authn body.tels-custom-authn .forgot-password-form-wrapper,
 html.tels-custom-authn body.tels-custom-authn .reset-password-form-wrapper {
-  display: flex !important;
+  display: flex;
   align-items: center;
   justify-content: center;
-  width: 100% !important;
+  width: 100%;
   max-width: none !important;
   min-height: 100vh;
-  margin: 0 !important;
+  margin: 0;
   padding: 2.5rem 1rem !important;
-  background: transparent !important;
+  background: transparent;
 }
 @media (min-width: 576px) {
   html.tels-custom-authn body.tels-custom-authn .custom-logistration-container > .main-content,
@@ -7984,15 +7984,15 @@ html.tels-custom-authn body.tels-custom-authn .reset-password-form-wrapper {
   }
 }
 html.tels-custom-authn body.tels-custom-authn .login-centered-layout, html.tels-custom-authn body.tels-custom-authn .login-split-layout, html.tels-custom-authn body.tels-custom-authn .forgot-password-form-container, html.tels-custom-authn body.tels-custom-authn .reset-password-form-container {
-  display: block !important;
-  width: 100% !important;
-  max-width: 30rem !important;
-  margin: 0 auto !important;
-  padding: 2.5rem 2.25rem !important;
+  display: block;
+  width: 100%;
+  max-width: 30rem;
+  margin: 0 auto;
+  padding: 2.5rem 2.25rem;
   border: 1px solid var(--pgn-color-light-400) !important;
   border-radius: calc(var(--pgn-size-border-radius-lg) * 2) !important;
   background: var(--pgn-color-bg-base) !important;
-  box-shadow: var(--pgn-elevation-box-shadow-centered-2) !important;
+  box-shadow: var(--pgn-elevation-box-shadow-centered-2);
   color: var(--pgn-color-text-base);
   text-align: start;
 }
@@ -8011,37 +8011,37 @@ html.tels-custom-authn body.tels-custom-authn .traditional-login-section,
 html.tels-custom-authn body.tels-custom-authn .social-login-section,
 html.tels-custom-authn body.tels-custom-authn .registration-form {
   width: 100% !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-  background: transparent !important;
-  box-shadow: none !important;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
 }
 html.tels-custom-authn body.tels-custom-authn .logo-section {
-  display: flex !important;
-  justify-content: flex-start !important;
+  display: flex;
+  justify-content: flex-start;
   margin: 0 0 1.75rem !important;
-  padding: 0 !important;
+  padding: 0;
 }
 html.tels-custom-authn body.tels-custom-authn .logo-section .titan-logo img {
   display: block;
-  width: auto !important;
-  max-width: 12rem !important;
-  max-height: 3.5rem !important;
+  width: auto;
+  max-width: 12rem;
+  max-height: 3.5rem;
   object-fit: contain;
 }
 html.tels-custom-authn body.tels-custom-authn .main-heading,
 html.tels-custom-authn body.tels-custom-authn .forgot-password-title,
 html.tels-custom-authn body.tels-custom-authn .reset-password-title {
   margin: 0 0 0.5rem !important;
-  padding: 0 !important;
-  font-family: var(--pgn-typography-headings-font-family, var(--pgn-typography-font-family-base)) !important;
-  font-size: var(--pgn-typography-font-size-h3-base) !important;
-  font-weight: var(--pgn-typography-headings-font-weight, 700) !important;
-  line-height: var(--pgn-typography-headings-line-height, 1.25) !important;
-  color: var(--pgn-color-text-base) !important;
-  text-align: start !important;
+  padding: 0;
+  font-family: var(--pgn-typography-headings-font-family, var(--pgn-typography-font-family-base));
+  font-size: var(--pgn-typography-font-size-h3-base);
+  font-weight: var(--pgn-typography-headings-font-weight, 700);
+  line-height: var(--pgn-typography-headings-line-height, 1.25);
+  color: var(--pgn-color-text-base);
+  text-align: start;
 }
 @media (max-width: 575.98px) {
   html.tels-custom-authn body.tels-custom-authn .main-heading,
@@ -8054,40 +8054,40 @@ html.tels-custom-authn body.tels-custom-authn .section-heading,
 html.tels-custom-authn body.tels-custom-authn .forgot-password-instructions,
 html.tels-custom-authn body.tels-custom-authn .reset-password-instructions {
   margin: 0 0 1.75rem !important;
-  padding: 0 !important;
-  font-size: var(--pgn-typography-font-size-base) !important;
-  font-weight: var(--pgn-typography-font-weight-normal, 400) !important;
-  line-height: 1.5 !important;
-  color: var(--pgn-color-text-light) !important;
+  padding: 0;
+  font-size: var(--pgn-typography-font-size-base);
+  font-weight: var(--pgn-typography-font-weight-normal, 400);
+  line-height: 1.5;
+  color: var(--pgn-color-text-light);
   text-align: start !important;
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-group,
 html.tels-custom-authn body.tels-custom-authn .pgn__form-group .pgn__form-control-decorator-group,
 html.tels-custom-authn body.tels-custom-authn .pgn__form-group .form-control {
   width: 100% !important;
-  max-width: none !important;
+  max-width: none;
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-group {
   margin-block-end: 1.25rem !important;
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-label,
 html.tels-custom-authn body.tels-custom-authn .form-label {
-  margin-block-end: 0.5rem !important;
-  font-size: max(1rem, var(--pgn-typography-font-size-sm)) !important;
-  font-weight: var(--pgn-typography-font-weight-semi-bold, 600) !important;
-  color: var(--pgn-color-text-base) !important;
+  margin-block-end: 0.5rem;
+  font-size: max(1rem, var(--pgn-typography-font-size-sm));
+  font-weight: var(--pgn-typography-font-weight-semi-bold, 600);
+  color: var(--pgn-color-text-base);
 }
 html.tels-custom-authn body.tels-custom-authn .form-control {
-  height: var(--pgn-size-form-input-height-lg, 3rem) !important;
-  padding-block: 0 !important;
-  padding-inline: 1rem !important;
+  height: var(--pgn-size-form-input-height-lg, 3rem);
+  padding-block: 0;
+  padding-inline: 1rem;
   border: 1px solid var(--pgn-color-light-500) !important;
   border-radius: var(--pgn-size-form-input-radius-border-base) !important;
   background: var(--pgn-color-bg-base) !important;
-  font-family: var(--pgn-typography-font-family-base) !important;
-  font-size: max(1rem, var(--pgn-typography-form-input-font-size-base)) !important;
+  font-family: var(--pgn-typography-font-family-base);
+  font-size: max(1rem, var(--pgn-typography-form-input-font-size-base));
   color: var(--pgn-color-text-base) !important;
-  box-shadow: none !important;
+  box-shadow: none;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 html.tels-custom-authn body.tels-custom-authn .form-control::placeholder {
@@ -8103,7 +8103,7 @@ html.tels-custom-authn body.tels-custom-authn .form-control:focus {
   outline: none;
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-control-decorator-group.has-trailing-element .form-control {
-  padding-inline-end: 3rem !important;
+  padding-inline-end: 3rem;
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-control-decorator-trailing {
   inset-inline-end: 0.5rem;
@@ -8125,12 +8125,12 @@ html.tels-custom-authn body.tels-custom-authn .invalid-feedback,
 html.tels-custom-authn body.tels-custom-authn .pgn__form-checkbox,
 html.tels-custom-authn body.tels-custom-authn .pgn__form-checkbox-input + div,
 html.tels-custom-authn body.tels-custom-authn .form-check-label {
-  font-size: max(1rem, var(--pgn-typography-font-size-sm)) !important;
-  line-height: 1.45 !important;
+  font-size: max(1rem, var(--pgn-typography-font-size-sm));
+  line-height: 1.45;
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-text-default,
 html.tels-custom-authn body.tels-custom-authn .pgn__form-text-default span {
-  color: var(--pgn-color-text-light) !important;
+  color: var(--pgn-color-text-light);
 }
 html.tels-custom-authn body.tels-custom-authn .pgn__form-text-invalid,
 html.tels-custom-authn body.tels-custom-authn .pgn__form-text-invalid span,
@@ -8142,22 +8142,22 @@ html.tels-custom-authn body.tels-custom-authn .register-button,
 html.tels-custom-authn body.tels-custom-authn #register-user,
 html.tels-custom-authn body.tels-custom-authn .forgot-password--button,
 html.tels-custom-authn body.tels-custom-authn .reset-password--button {
-  display: inline-flex !important;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   width: 100% !important;
-  min-height: var(--pgn-size-form-input-height-lg, 3rem) !important;
+  min-height: var(--pgn-size-form-input-height-lg, 3rem);
   margin: 0.25rem 0 0 !important;
   padding: var(--pgn-spacing-btn-padding-y-base) var(--pgn-spacing-btn-padding-x-base) !important;
   border: var(--pgn-size-btn-border-width, 1px) solid var(--pgn-color-primary-base) !important;
   border-radius: var(--pgn-size-btn-border-radius-base) !important;
   background: var(--pgn-color-primary-base) !important;
-  color: var(--pgn-color-text-inverse) !important;
-  font-family: var(--pgn-typography-btn-font-family, var(--pgn-typography-font-family-base)) !important;
-  font-size: max(1rem, var(--pgn-typography-btn-font-size-base)) !important;
-  font-weight: var(--pgn-typography-btn-font-weight, 600) !important;
-  line-height: var(--pgn-typography-btn-line-height-base, 1.5) !important;
-  box-shadow: none !important;
+  color: var(--pgn-color-text-inverse);
+  font-family: var(--pgn-typography-btn-font-family, var(--pgn-typography-font-family-base));
+  font-size: max(1rem, var(--pgn-typography-btn-font-size-base));
+  font-weight: var(--pgn-typography-btn-font-weight, 600);
+  line-height: var(--pgn-typography-btn-line-height-base, 1.5);
+  box-shadow: none;
 }
 html.tels-custom-authn body.tels-custom-authn .login-btn:hover, html.tels-custom-authn body.tels-custom-authn .login-btn:focus-visible,
 html.tels-custom-authn body.tels-custom-authn .register-button:hover,
@@ -8180,33 +8180,33 @@ html.tels-custom-authn body.tels-custom-authn .reset-password--button:focus-visi
   outline: none;
 }
 html.tels-custom-authn body.tels-custom-authn .forgot-password-link {
-  display: block !important;
-  margin: 1.25rem 0 0 !important;
-  font-size: var(--pgn-typography-font-size-base) !important;
-  font-weight: var(--pgn-typography-font-weight-semi-bold, 600) !important;
-  text-align: center !important;
-  color: var(--pgn-color-link-base, var(--pgn-color-primary-base)) !important;
+  display: block;
+  margin: 1.25rem 0 0;
+  font-size: var(--pgn-typography-font-size-base);
+  font-weight: var(--pgn-typography-font-weight-semi-bold, 600);
+  text-align: center;
+  color: var(--pgn-color-link-base, var(--pgn-color-primary-base));
 }
 html.tels-custom-authn body.tels-custom-authn .signup-text,
 html.tels-custom-authn body.tels-custom-authn .help-text,
 html.tels-custom-authn body.tels-custom-authn .support-info,
 html.tels-custom-authn body.tels-custom-authn .support-info span {
-  font-size: var(--pgn-typography-font-size-base) !important;
-  color: var(--pgn-color-text-light) !important;
+  font-size: var(--pgn-typography-font-size-base);
+  color: var(--pgn-color-text-light);
 }
 html.tels-custom-authn body.tels-custom-authn .signup-link,
 html.tels-custom-authn body.tels-custom-authn .help-link,
 html.tels-custom-authn body.tels-custom-authn .support-info a {
-  display: inline !important;
-  padding: 0 !important;
-  margin: 0 !important;
+  display: inline;
+  padding: 0;
+  margin: 0;
   border: 0 !important;
-  vertical-align: baseline !important;
-  font-size: var(--pgn-typography-font-size-base) !important;
-  font-weight: var(--pgn-typography-font-weight-semi-bold, 600) !important;
+  vertical-align: baseline;
+  font-size: var(--pgn-typography-font-size-base);
+  font-weight: var(--pgn-typography-font-weight-semi-bold, 600);
   color: var(--pgn-color-link-base, var(--pgn-color-primary-base)) !important;
   text-decoration: none !important;
-  box-shadow: none !important;
+  box-shadow: none;
 }
 html.tels-custom-authn body.tels-custom-authn .signup-link:hover,
 html.tels-custom-authn body.tels-custom-authn .help-link:hover,
@@ -8223,28 +8223,28 @@ html.tels-custom-authn body.tels-custom-authn .help-section {
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.375rem;
-  margin-block-start: 1.75rem !important;
+  margin-block-start: 1.75rem;
   padding-block-start: 1.5rem;
   border-block-start: 1px solid var(--pgn-color-light-400);
 }
 html.tels-custom-authn body.tels-custom-authn .support-info {
-  margin: 0.75rem 0 0 !important;
-  text-align: center !important;
+  margin: 0.75rem 0 0;
+  text-align: center;
 }
 html.tels-custom-authn body.tels-custom-authn .back-button-container {
-  margin: 0 0 1.25rem !important;
+  margin: 0 0 1.25rem;
 }
 html.tels-custom-authn body.tels-custom-authn .back-button {
-  display: inline-flex !important;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 2.5rem !important;
-  height: 2.5rem !important;
-  padding: 0 !important;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
   border: 1px solid var(--pgn-color-light-400) !important;
   border-radius: 50% !important;
   background: var(--pgn-color-bg-base) !important;
-  color: var(--pgn-color-text-base) !important;
+  color: var(--pgn-color-text-base);
 }
 html.tels-custom-authn body.tels-custom-authn .back-button:hover, html.tels-custom-authn body.tels-custom-authn .back-button:focus-visible {
   border-color: var(--pgn-color-primary-base) !important;
