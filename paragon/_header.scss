@@ -702,6 +702,35 @@ $tels-header-avatar-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.or
   .bg-white {
     background-color: var(--pgn-color-bg-surface, var(--pgn-color-white)) !important;
   }
+
+  // The plugin hard-codes its sizes (12.25px text, 14px "load more", 9px count, 91vh height,
+  // -60px top margin) with !important; the type and spacing tokens win here.
+  font-size: var(--pgn-typography-font-size-sm) !important;
+  margin-top: var(--pgn-spacing-spacer-2) !important;
+
+  &.height-91vh,
+  &.height-100vh {
+    height: auto;
+    // Below the header (5rem) with the same gap at the bottom, so it never runs off the screen.
+    max-height: calc(100vh - 5rem - 2 * var(--pgn-spacing-spacer-3));
+  }
+
+  [role="tab"],
+  .nav-link {
+    font-size: var(--pgn-typography-font-size-sm) !important;
+  }
+
+  .load-more-btn {
+    font-size: var(--pgn-typography-font-size-sm) !important;
+  }
+
+  .expandable {
+    font-size: var(--pgn-typography-badge-font-size) !important;
+  }
+}
+
+.tels-header-extras #notificationIcon .notification-badge {
+  font-size: var(--pgn-typography-badge-font-size) !important;
 }
 
 // Narrow screens: the tray stays inside the screen (the plugin gives it 100% width plus a left

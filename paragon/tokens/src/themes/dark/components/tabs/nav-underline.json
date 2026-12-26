@@ -57,7 +57,7 @@
             },
             "active": {
               "text": {
-                "$value": "{color.primary.base}",
+                "$value": "{color.primary.400}",
                 "$description": "Selected tab text (dark) → --pgn-color-nav-tabs-base-link-active-text"
               },
               "bg": {

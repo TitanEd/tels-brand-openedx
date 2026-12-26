@@ -30,7 +30,7 @@
           "$description": "Page hover background (dark) → --pgn-color-pagination-bg-hover"
         },
         "active": {
-          "$value": "{color.primary.base}",
+          "$value": "{color.primary.700}",
           "$description": "Current page background (dark) → --pgn-color-pagination-bg-active"
         },
         "disabled": {

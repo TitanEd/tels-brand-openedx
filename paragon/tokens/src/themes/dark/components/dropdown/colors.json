@@ -13,7 +13,7 @@
         },
         "hover": {
           "bg": {
-            "$value": "{color.primary.base}",
+            "$value": "{color.primary.700}",
             "$description": "Item hover/focus/active bg → --pgn-color-dropdown-item-hover-bg"
           },
           "text": {
