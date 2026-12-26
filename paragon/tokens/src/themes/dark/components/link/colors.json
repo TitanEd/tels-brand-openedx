@@ -3,11 +3,11 @@
   "color": {
     "link": {
       "base": {
-        "$value": "{color.primary.base}",
+        "$value": "{color.primary.400}",
         "$description": "Link on dark → --pgn-color-link-base"
       },
       "hover": {
-        "$value": "{color.primary.400}",
+        "$value": "{color.primary.300}",
         "modify": null,
         "$description": "Link hover on dark → --pgn-color-link-hover"
       },
@@ -25,12 +25,12 @@
       },
       "inline": {
         "base": {
-          "$value": "{color.primary.base}",
+          "$value": "{color.primary.400}",
           "$description": "Inline / mailto on dark → --pgn-color-link-inline-base"
         },
         "hover": {
           "base": {
-            "$value": "{color.primary.400}",
+            "$value": "{color.primary.300}",
             "modify": null,
             "$description": "Inline link hover on dark → --pgn-color-link-inline-hover-base"
           },
@@ -89,7 +89,7 @@
           "$description": "Muted link on dark → --pgn-color-link-muted-base"
         },
         "hover": {
-          "$value": "{color.primary.base}",
+          "$value": "{color.primary.400}",
           "$description": "Muted link hover on dark → --pgn-color-link-muted-hover"
         }
       }

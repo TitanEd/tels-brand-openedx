@@ -13,7 +13,7 @@
           }
         },
         "primary": {
-          "$value": "{color.primary.base}",
+          "$value": "{color.primary.700}",
           "$description": "Dark twin of the light token (scripts/sync-dark-tokens.js). Paragon default → --pgn-color-bubble-bg-primary",
           "$extensions": {
             "tels": {

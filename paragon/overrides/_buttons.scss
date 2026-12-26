@@ -109,6 +109,17 @@ $tels-outline-variants: (
   }
 }
 
+// Keyboard focus ring for outline buttons (WCAG 2.4.7, FE-13). Only keyboard focus, so mouse clicks look as before.
+// One shared rule (not per variant) to stay inside the CSS size budget.
+.btn[class*="btn-outline-"]:focus-visible:not(:disabled) {
+  outline: var(--pgn-size-btn-focus-width, 2px) solid var(--pgn-color-btn-focus-outline-outline-primary, var(--pgn-color-primary-base)) !important;
+  outline-offset: var(--pgn-size-btn-focus-width, 2px) !important;
+}
+
+.btn[class*="btn-inverse-outline-"]:focus-visible:not(:disabled) {
+  outline-color: var(--pgn-color-btn-focus-outline-inverse-outline-primary, var(--pgn-color-white)) !important;
+}
+
 // ---------------------------------------------------------------------------
 // Paragon solid paint path (mirrors @openedx/paragon Button/index.scss)
 // brandOverride replaces Paragon core — without this, --pgn-btn-hover-bg
@@ -334,5 +345,29 @@ a.btn.btn-brand,
   &:hover,
   &:focus {
     color: var(--pgn-color-btn-hover-text-brand) !important;
+  }
+}
+
+// Dark mode: the MFE shell library paints .btn-primary and .btn-brand from its legacy
+// --primary variable with !important, which skips the dark button tokens (white text on the
+// base primary is below 4.5:1). Here both use the primary button tokens, as the library does in
+// light mode. Light mode is unchanged.
+[data-paragon-theme-variant="dark"] :is(button, a).btn:is(.btn-primary, .btn-brand):not(:disabled):not(.disabled) {
+  color: var(--pgn-color-btn-text-primary) !important;
+  background-color: var(--pgn-color-btn-bg-primary) !important;
+  border-color: var(--pgn-color-btn-border-primary) !important;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--pgn-color-btn-hover-text-primary) !important;
+    background-color: var(--pgn-color-btn-hover-bg-primary) !important;
+    border-color: var(--pgn-color-btn-hover-border-primary) !important;
+  }
+
+  &:active,
+  &.active {
+    color: var(--pgn-color-btn-active-text-primary) !important;
+    background-color: var(--pgn-color-btn-active-bg-primary) !important;
+    border-color: var(--pgn-color-btn-active-border-primary) !important;
   }
 }

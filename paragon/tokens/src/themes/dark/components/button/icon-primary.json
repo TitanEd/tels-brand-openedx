@@ -5,7 +5,7 @@
       "text": {
         "primary": {
           "base": {
-            "$value": "{color.primary.base}",
+            "$value": "{color.primary.400}",
             "$description": "Icon (dark) → --pgn-color-icon-button-text-primary-base"
           },
           "hover": {
@@ -73,12 +73,12 @@
       "bg": {
         "primary": {
           "hover": {
-            "$value": "{color.primary.base}",
+            "$value": "{color.primary.700}",
             "$description": "Hover fill (dark) → --pgn-color-icon-button-bg-primary-hover"
           },
           "active": {
             "base": {
-              "$value": "{color.primary.base}",
+              "$value": "{color.primary.700}",
               "$description": "Pressed fill (dark) → --pgn-color-icon-button-bg-primary-active-base"
             },
             "focus": {

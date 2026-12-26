@@ -4,7 +4,7 @@
     "btn": {
       "bg": {
         "brand": {
-          "$value": "{color.brand.base}",
+          "$value": "{color.brand.700}",
           "$description": "bg (dark) → --pgn-color-btn-bg-brand"
         }
       },
@@ -24,7 +24,7 @@
       "hover": {
         "bg": {
           "brand": {
-            "$value": "{color.theme.hover.brand}",
+            "$value": "{color.brand.800}",
             "$description": "Hover bg (dark) → --pgn-color-btn-hover-bg-brand"
           }
         },
@@ -37,7 +37,7 @@
         },
         "border": {
           "brand": {
-            "$value": "{color.theme.hover.brand}",
+            "$value": "{color.brand.800}",
             "$description": "Hover border (dark) → --pgn-color-btn-hover-border-brand"
           }
         }
@@ -45,7 +45,7 @@
       "active": {
         "bg": {
           "brand": {
-            "$value": "{color.theme.active.brand}",
+            "$value": "{color.brand.900}",
             "$description": "Active bg (dark) → --pgn-color-btn-active-bg-brand"
           }
         },
@@ -58,7 +58,7 @@
         },
         "border": {
           "brand": {
-            "$value": "{color.theme.active.brand}",
+            "$value": "{color.brand.900}",
             "$description": "Active border (dark) → --pgn-color-btn-active-border-brand"
           }
         }

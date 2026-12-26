@@ -4,7 +4,7 @@
     "btn": {
       "bg": {
         "primary": {
-          "$value": "{color.primary.base}",
+          "$value": "{color.primary.700}",
           "$description": "Solid primary bg (dark) → --pgn-color-btn-bg-primary"
         }
       },
@@ -18,7 +18,7 @@
       "hover": {
         "bg": {
           "primary": {
-            "$value": "{color.theme.hover.primary}",
+            "$value": "{color.primary.800}",
             "$description": "Hover bg (dark) → --pgn-color-btn-hover-bg-primary"
           }
         },
@@ -31,7 +31,7 @@
         },
         "border": {
           "primary": {
-            "$value": "{color.theme.hover.primary}",
+            "$value": "{color.primary.800}",
             "$description": "Hover border (dark)"
           }
         }
@@ -39,7 +39,7 @@
       "active": {
         "bg": {
           "primary": {
-            "$value": "{color.theme.active.primary}",
+            "$value": "{color.primary.900}",
             "$description": "Active bg (dark)"
           }
         },
@@ -52,7 +52,7 @@
         },
         "border": {
           "primary": {
-            "$value": "{color.theme.active.primary}",
+            "$value": "{color.primary.900}",
             "$description": "Active border (dark)"
           }
         }

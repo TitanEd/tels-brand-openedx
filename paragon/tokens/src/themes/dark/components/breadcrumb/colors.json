@@ -3,7 +3,7 @@
   "color": {
     "breadcrumb": {
       "base": {
-        "$value": "{color.primary.base}",
+        "$value": "{color.primary.400}",
         "$description": "Breadcrumb link (dark) → --pgn-color-breadcrumb-base"
       },
       "active": {

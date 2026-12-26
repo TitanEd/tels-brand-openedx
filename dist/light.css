@@ -4946,14 +4946,19 @@ select.form-control.has-value option,
   background-color: var(--pgn-color-white);
   color: var(--pgn-color-text-base);
 }
-select.form-control option:checked, select.form-control option:hover, select.form-control option:focus,
+select.form-control option:checked,
 select.form-control.has-value option:checked,
+.pgn__form-control-decorator-group > select.form-control option:checked {
+  background: color-mix(in srgb, var(--pgn-color-primary-base) 12%, var(--pgn-color-white)) !important;
+  color: var(--pgn-color-text-base) !important;
+  font-weight: var(--pgn-typography-font-weight-semi-bold, 600);
+  box-shadow: inset var(--pgn-size-btn-focus-width, 2px) 0 0 var(--pgn-color-primary-base);
+}
+select.form-control option:hover, select.form-control option:focus-visible,
 select.form-control.has-value option:hover,
-select.form-control.has-value option:focus,
-.pgn__form-control-decorator-group > select.form-control option:checked,
+select.form-control.has-value option:focus-visible,
 .pgn__form-control-decorator-group > select.form-control option:hover,
-.pgn__form-control-decorator-group > select.form-control option:focus {
-  background-color: var(--pgn-color-primary-base) !important;
+.pgn__form-control-decorator-group > select.form-control option:focus-visible {
   background: var(--pgn-color-primary-base) linear-gradient(0deg, var(--pgn-color-primary-base) 0%, var(--pgn-color-primary-base) 100%) !important;
   color: var(--pgn-color-text-inverse) !important;
 }
@@ -6348,6 +6353,15 @@ a.btn.btn-inverse-outline-dark.disabled,
   opacity: var(--pgn-other-btn-disabled-opacity, 0.65);
 }
 
+.btn[class*=btn-outline-]:focus-visible:not(:disabled) {
+  outline: var(--pgn-size-btn-focus-width, 2px) solid var(--pgn-color-btn-focus-outline-outline-primary, var(--pgn-color-primary-base)) !important;
+  outline-offset: var(--pgn-size-btn-focus-width, 2px) !important;
+}
+
+.btn[class*=btn-inverse-outline-]:focus-visible:not(:disabled) {
+  outline-color: var(--pgn-color-btn-focus-outline-inverse-outline-primary, var(--pgn-color-white)) !important;
+}
+
 .btn:not(.btn-link) {
   color: var(--pgn-btn-color, var(--pgn-color-body-base));
   background-color: var(--pgn-btn-bg, transparent);
@@ -6979,6 +6993,22 @@ a.btn.btn-brand:hover, a.btn.btn-brand:focus,
   color: var(--pgn-color-btn-hover-text-brand) !important;
 }
 
+[data-paragon-theme-variant=dark] :is(button, a).btn:is(.btn-primary, .btn-brand):not(:disabled):not(.disabled) {
+  color: var(--pgn-color-btn-text-primary) !important;
+  background-color: var(--pgn-color-btn-bg-primary) !important;
+  border-color: var(--pgn-color-btn-border-primary) !important;
+}
+[data-paragon-theme-variant=dark] :is(button, a).btn:is(.btn-primary, .btn-brand):not(:disabled):not(.disabled):hover, [data-paragon-theme-variant=dark] :is(button, a).btn:is(.btn-primary, .btn-brand):not(:disabled):not(.disabled):focus-visible {
+  color: var(--pgn-color-btn-hover-text-primary) !important;
+  background-color: var(--pgn-color-btn-hover-bg-primary) !important;
+  border-color: var(--pgn-color-btn-hover-border-primary) !important;
+}
+[data-paragon-theme-variant=dark] :is(button, a).btn:is(.btn-primary, .btn-brand):not(:disabled):not(.disabled):active, [data-paragon-theme-variant=dark] :is(button, a).btn:is(.btn-primary, .btn-brand):not(:disabled):not(.disabled).active {
+  color: var(--pgn-color-btn-active-text-primary) !important;
+  background-color: var(--pgn-color-btn-active-bg-primary) !important;
+  border-color: var(--pgn-color-btn-active-border-primary) !important;
+}
+
 a.inline-link,
 a.pgn__hyperlink,
 a.pgn__hyperlink.inline-link,
@@ -7194,8 +7224,13 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
   background-color: var(--pgn-color-white);
   color: var(--pgn-color-text-base);
 }
-.tox .tox-selectfield select option:checked, .tox .tox-selectfield select option:hover, .tox .tox-selectfield select option:focus {
-  background-color: var(--pgn-color-primary-base) !important;
+.tox .tox-selectfield select option:checked {
+  background: color-mix(in srgb, var(--pgn-color-primary-base) 12%, var(--pgn-color-white)) !important;
+  color: var(--pgn-color-text-base) !important;
+  font-weight: var(--pgn-typography-font-weight-semi-bold, 600);
+  box-shadow: inset var(--pgn-size-btn-focus-width, 2px) 0 0 var(--pgn-color-primary-base);
+}
+.tox .tox-selectfield select option:hover, .tox .tox-selectfield select option:focus-visible {
   background: var(--pgn-color-primary-base) linear-gradient(0deg, var(--pgn-color-primary-base) 0%, var(--pgn-color-primary-base) 100%) !important;
   color: var(--pgn-color-text-inverse) !important;
 }
@@ -7904,6 +7939,7 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
   margin: 0 !important;
   color: var(--pgn-color-text-inverse, #fff);
   pointer-events: auto;
+  font-size: var(--pgn-typography-badge-font-size) !important;
 }
 
 .tels-header-extras #notificationIcon .notification-badge-unrounded {
@@ -7915,10 +7951,26 @@ a:not(.btn):not(.nav-link):not(.dropdown-item):not(.btn-link):not(.pgn__tab_more
   border-radius: var(--pgn-size-border-radius-lg, 0.5rem) !important;
   box-shadow: var(--pgn-elevation-box-shadow-level-3, 0 0.5rem 1.5rem rgba(0, 0, 0, 0.18));
   z-index: 1060;
+  font-size: var(--pgn-typography-font-size-sm) !important;
+  margin-top: var(--pgn-spacing-spacer-2) !important;
 }
 #notificationTray.popover .popover-header,
 #notificationTray.popover .bg-white {
   background-color: var(--pgn-color-bg-surface, var(--pgn-color-white)) !important;
+}
+#notificationTray.popover.height-91vh, #notificationTray.popover.height-100vh {
+  height: auto;
+  max-height: calc(100vh - 5rem - 2 * var(--pgn-spacing-spacer-3));
+}
+#notificationTray.popover [role=tab],
+#notificationTray.popover .nav-link {
+  font-size: var(--pgn-typography-font-size-sm) !important;
+}
+#notificationTray.popover .load-more-btn {
+  font-size: var(--pgn-typography-font-size-sm) !important;
+}
+#notificationTray.popover .expandable {
+  font-size: var(--pgn-typography-badge-font-size) !important;
 }
 
 @media (max-width: 767.98px) {
@@ -8555,23 +8607,28 @@ footer[role=contentinfo]:not(.tutor-container) > .container-xl {
   background-color: var(--pgn-color-white);
   color: var(--pgn-color-text-base);
 }
-#root main > .d-flex.sidebar-container.page-gradebook select.form-control option:checked, #root main > .d-flex.sidebar-container.page-gradebook select.form-control option:hover, #root main > .d-flex.sidebar-container.page-gradebook select.form-control option:focus,
+#root main > .d-flex.sidebar-container.page-gradebook select.form-control option:checked,
 #root main > .d-flex.sidebar-container.page-gradebook select.form-control.has-value option:checked,
-#root main > .d-flex.sidebar-container.page-gradebook select.form-control.has-value option:hover,
-#root main > .d-flex.sidebar-container.page-gradebook select.form-control.has-value option:focus,
 #root main > .d-flex.sidebar-container.page-gradebook .pgn__form-control-decorator-group > select.form-control option:checked,
-#root main > .d-flex.sidebar-container.page-gradebook .pgn__form-control-decorator-group > select.form-control option:hover,
-#root main > .d-flex.sidebar-container.page-gradebook .pgn__form-control-decorator-group > select.form-control option:focus,
 .page-gradebook select.form-control option:checked,
-.page-gradebook select.form-control option:hover,
-.page-gradebook select.form-control option:focus,
 .page-gradebook select.form-control.has-value option:checked,
+.page-gradebook .pgn__form-control-decorator-group > select.form-control option:checked {
+  background: color-mix(in srgb, var(--pgn-color-primary-base) 12%, var(--pgn-color-white)) !important;
+  color: var(--pgn-color-text-base) !important;
+  font-weight: var(--pgn-typography-font-weight-semi-bold, 600);
+  box-shadow: inset var(--pgn-size-btn-focus-width, 2px) 0 0 var(--pgn-color-primary-base);
+}
+#root main > .d-flex.sidebar-container.page-gradebook select.form-control option:hover, #root main > .d-flex.sidebar-container.page-gradebook select.form-control option:focus-visible,
+#root main > .d-flex.sidebar-container.page-gradebook select.form-control.has-value option:hover,
+#root main > .d-flex.sidebar-container.page-gradebook select.form-control.has-value option:focus-visible,
+#root main > .d-flex.sidebar-container.page-gradebook .pgn__form-control-decorator-group > select.form-control option:hover,
+#root main > .d-flex.sidebar-container.page-gradebook .pgn__form-control-decorator-group > select.form-control option:focus-visible,
+.page-gradebook select.form-control option:hover,
+.page-gradebook select.form-control option:focus-visible,
 .page-gradebook select.form-control.has-value option:hover,
-.page-gradebook select.form-control.has-value option:focus,
-.page-gradebook .pgn__form-control-decorator-group > select.form-control option:checked,
+.page-gradebook select.form-control.has-value option:focus-visible,
 .page-gradebook .pgn__form-control-decorator-group > select.form-control option:hover,
-.page-gradebook .pgn__form-control-decorator-group > select.form-control option:focus {
-  background-color: var(--pgn-color-primary-base) !important;
+.page-gradebook .pgn__form-control-decorator-group > select.form-control option:focus-visible {
   background: var(--pgn-color-primary-base) linear-gradient(0deg, var(--pgn-color-primary-base) 0%, var(--pgn-color-primary-base) 100%) !important;
   color: var(--pgn-color-text-inverse) !important;
 }
@@ -9891,20 +9948,25 @@ footer[role=contentinfo]:not(.tutor-container) > .container-xl {
   background-color: var(--pgn-color-white);
   color: var(--pgn-color-text-base);
 }
-#root .discussion-posts select.form-control option:checked, #root .discussion-posts select.form-control option:hover, #root .discussion-posts select.form-control option:focus,
+#root .discussion-posts select.form-control option:checked,
 #root .discussion-comments select.form-control option:checked,
-#root .discussion-comments select.form-control option:hover,
-#root .discussion-comments select.form-control option:focus,
 #root .forum-nav-browse-filter select.form-control option:checked,
-#root .forum-nav-browse-filter select.form-control option:hover,
-#root .forum-nav-browse-filter select.form-control option:focus,
 #root [data-testid=posts-view] select.form-control option:checked,
+#root [class*=discussion] select.form-control option:checked {
+  background: color-mix(in srgb, var(--pgn-color-primary-base) 12%, var(--pgn-color-white)) !important;
+  color: var(--pgn-color-text-base) !important;
+  font-weight: var(--pgn-typography-font-weight-semi-bold, 600);
+  box-shadow: inset var(--pgn-size-btn-focus-width, 2px) 0 0 var(--pgn-color-primary-base);
+}
+#root .discussion-posts select.form-control option:hover, #root .discussion-posts select.form-control option:focus-visible,
+#root .discussion-comments select.form-control option:hover,
+#root .discussion-comments select.form-control option:focus-visible,
+#root .forum-nav-browse-filter select.form-control option:hover,
+#root .forum-nav-browse-filter select.form-control option:focus-visible,
 #root [data-testid=posts-view] select.form-control option:hover,
-#root [data-testid=posts-view] select.form-control option:focus,
-#root [class*=discussion] select.form-control option:checked,
+#root [data-testid=posts-view] select.form-control option:focus-visible,
 #root [class*=discussion] select.form-control option:hover,
-#root [class*=discussion] select.form-control option:focus {
-  background-color: var(--pgn-color-primary-base) !important;
+#root [class*=discussion] select.form-control option:focus-visible {
   background: var(--pgn-color-primary-base) linear-gradient(0deg, var(--pgn-color-primary-base) 0%, var(--pgn-color-primary-base) 100%) !important;
   color: var(--pgn-color-text-inverse) !important;
 }
@@ -9974,11 +10036,16 @@ footer[role=contentinfo]:not(.tutor-container) > .container-xl {
   background-color: var(--pgn-color-white);
   color: var(--pgn-color-text-base);
 }
-.tox.tox-silver-sink.tox-tinymce-aux .tox-dialog .tox-selectfield select option:checked, .tox.tox-silver-sink.tox-tinymce-aux .tox-dialog .tox-selectfield select option:hover, .tox.tox-silver-sink.tox-tinymce-aux .tox-dialog .tox-selectfield select option:focus,
-.tox-tinymce-aux .tox-dialog .tox-selectfield select option:checked,
+.tox.tox-silver-sink.tox-tinymce-aux .tox-dialog .tox-selectfield select option:checked,
+.tox-tinymce-aux .tox-dialog .tox-selectfield select option:checked {
+  background: color-mix(in srgb, var(--pgn-color-primary-base) 12%, var(--pgn-color-white)) !important;
+  color: var(--pgn-color-text-base) !important;
+  font-weight: var(--pgn-typography-font-weight-semi-bold, 600);
+  box-shadow: inset var(--pgn-size-btn-focus-width, 2px) 0 0 var(--pgn-color-primary-base);
+}
+.tox.tox-silver-sink.tox-tinymce-aux .tox-dialog .tox-selectfield select option:hover, .tox.tox-silver-sink.tox-tinymce-aux .tox-dialog .tox-selectfield select option:focus-visible,
 .tox-tinymce-aux .tox-dialog .tox-selectfield select option:hover,
-.tox-tinymce-aux .tox-dialog .tox-selectfield select option:focus {
-  background-color: var(--pgn-color-primary-base) !important;
+.tox-tinymce-aux .tox-dialog .tox-selectfield select option:focus-visible {
   background: var(--pgn-color-primary-base) linear-gradient(0deg, var(--pgn-color-primary-base) 0%, var(--pgn-color-primary-base) 100%) !important;
   color: var(--pgn-color-text-inverse) !important;
 }

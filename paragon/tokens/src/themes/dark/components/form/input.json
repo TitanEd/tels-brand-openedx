@@ -90,13 +90,13 @@
           "checked": {
             "bg": {
               "base": {
-                "$value": "{color.primary.base}",
+                "$value": "{color.primary.700}",
                 "$description": "Checked checkbox/radio fill (dark) → --pgn-color-form-control-indicator-checked-bg-base"
               }
             },
             "border": {
               "base": {
-                "$value": "{color.primary.base}",
+                "$value": "{color.primary.700}",
                 "$description": "Checked checkbox/radio border (dark) → --pgn-color-form-control-indicator-checked-border-base"
               }
             }

@@ -19,14 +19,14 @@
       "button": {
         "bg": {
           "primary": {
-            "$value": "{color.primary.base}",
+            "$value": "{color.primary.700}",
             "$description": "Search submit button (dark) → --pgn-color-search-field-button-bg-primary"
           }
         }
       },
       "icon": {
         "base": {
-          "$value": "{color.primary.base}",
+          "$value": "{color.primary.400}",
           "$description": "Search icon (dark) → --pgn-color-search-field-icon-base"
         },
         "hover": {

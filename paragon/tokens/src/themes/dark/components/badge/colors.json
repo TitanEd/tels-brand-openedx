@@ -4,7 +4,7 @@
     "badge": {
       "bg": {
         "primary": {
-          "$value": "{color.primary.base}",
+          "$value": "{color.primary.700}",
           "$description": "Badge primary background (dark) → --pgn-color-badge-bg-primary"
         },
         "secondary": {

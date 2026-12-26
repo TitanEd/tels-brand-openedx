@@ -10,14 +10,14 @@
       },
       "text": {
         "outline-primary": {
-          "$value": "{color.primary.base}",
+          "$value": "{color.primary.400}",
           "modify": null,
           "$description": "text (dark) → --pgn-color-btn-text-outline-primary"
         }
       },
       "border": {
         "outline-primary": {
-          "$value": "{color.primary.base}",
+          "$value": "{color.primary.400}",
           "$description": "border (dark) → --pgn-color-btn-border-outline-primary"
         }
       },
@@ -30,14 +30,14 @@
         },
         "text": {
           "outline-primary": {
-            "$value": "{color.primary.400}",
+            "$value": "{color.primary.300}",
             "modify": null,
             "$description": "Hover text (dark) → --pgn-color-btn-hover-text-outline-primary"
           }
         },
         "border": {
           "outline-primary": {
-            "$value": "{color.primary.400}",
+            "$value": "{color.primary.300}",
             "$description": "Hover border (dark) → --pgn-color-btn-hover-border-outline-primary"
           }
         }
