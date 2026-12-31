@@ -1,0 +1,10 @@
+# The preview of all components ("npm run preview"), opened in Chrome with and without the pull request.
+server: env PREVIEW_PORT=8791 node scripts/preview-server.js
+address: http://127.0.0.1:8791
+parts: .preview-card
+links: false
+pages:
+  light: /light.html
+  dark: /dark.html
+  arabic: {path: /light.html, cookies: {openedx-language-preference: ar}}
+  phone: {path: /light.html, width: 390}

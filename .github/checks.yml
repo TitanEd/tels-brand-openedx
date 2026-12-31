@@ -1,0 +1,23 @@
+# Settings of the checks for pull requests. What each entry means: https://github.com/TitanEd/.github
+
+checks:
+  built: all
+  tokens: all
+
+# "make build" writes these; the check "built" compares them with their source.
+not_ours:
+  - "dist/**"
+
+settings:
+  lint:
+    # A line that needs an exception says why: /* stylelint-disable-line <rule> -- the reason */
+    styles:
+      declaration-no-important:
+        - true
+        - message: "!important: nothing can change this value later, not even dark mode. A more exact selector does the same."
+      declaration-property-value-disallowed-list:
+        - '/color|background|border|fill|stroke|outline/':
+            - '/(?<!var\([^()]*)#[0-9a-f]{3,8}\b/i'
+            - '/(?<!var\([^()]*)\b(rgb|hsl)a?\((?![^)]*var\()/i'
+            - '/(^|[\s,(])(white|black|gr[ae]y|red|green|blue|orange|yellow)($|[\s,)])/i'
+        - message: "A fixed colour: it does not follow dark mode or the colours of a customer. Use a token, var(--pgn-color-…)."

@@ -1,0 +1,105 @@
+name: PR checks
+
+# Runs on every pull request, whatever branch it goes to. A problem the pull request adds rejects it; older ones are only
+# listed. The checks, and how to run them on your own computer: https://github.com/TitanEd/.github
+# The checks of this repository only are in .github/checks, the settings in .github/checks.yml.
+on:
+  pull_request:
+    # "edited": the pull request may now go to another branch.
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+
+concurrency:
+  # A new push stops the checks of the one before.
+  group: checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  code:
+    name: Code
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Get the code and the tools
+        uses: TitanEd/.github/actions/prepare@main
+
+      - name: Syntax of every file
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: syntax}
+      - name: Passwords and keys in code
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: secrets}
+      - name: Lint and format
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: lint}
+      - name: Known holes in libraries
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: libraries}
+
+      - name: Keep the results for the robot
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/results@main
+
+  tests:
+    name: Style sheets
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Get the code and the tools
+        uses: TitanEd/.github/actions/prepare@main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Install Paragon and the other packages
+        run: npm ci --no-audit --no-fund --ignore-scripts
+
+      # The repo's own tests: the build ends with them.
+      - name: The style sheets can be built
+        run: make build
+      - name: Design tokens and contrast
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: tokens}
+      - name: Built files are up to date
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: built}
+
+      # The preview of all components, opened in Chrome with and without the pull request (.github/pages.yml).
+      - name: Get the preview of the version before ready
+        if: ${{ !cancelled() }}
+        run: ln -s "$PWD/node_modules" "$RUNNER_TEMP/before/node_modules"
+      - name: Contrast, accessibility and errors in the preview
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: pages}
+      - name: "Screenshots: light, dark, Arabic, phone"
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: screenshots}
+
+      - name: Keep the results for the robot
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/results@main
+        with: {name: style-sheets}
+
+  gate:
+    # The rules of the branches ask for this one: it is green only when every job above is.
+    name: PR gate
+    if: always()
+    needs: [code, tests]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - run: |
+          echo "The jobs above: $RESULTS"
+          ! grep -qE 'failure|cancelled|skipped' <<< "$RESULTS"
+        env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
