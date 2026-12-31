@@ -72,6 +72,19 @@ jobs:
         uses: TitanEd/.github/actions/check@main
         with: {check: built}
 
+      # The preview of all components, opened in Chrome with and without the pull request (.github/pages.yml).
+      - name: Get the preview of the version before ready
+        if: ${{ !cancelled() }}
+        run: ln -s "$PWD/node_modules" "$RUNNER_TEMP/before/node_modules"
+      - name: Contrast, accessibility and errors in the preview
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: pages}
+      - name: "Screenshots: light, dark, Arabic, phone"
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: screenshots}
+
       - name: Keep the results for the robot
         if: ${{ !cancelled() }}
         uses: TitanEd/.github/actions/results@main
