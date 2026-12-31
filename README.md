@@ -14,6 +14,11 @@ npm run serve     # dist/ + values saved or previewed on the preview page, for T
 npm run preview   # Themes (create / use theme templates, font upload) + global + component token cards with Edit (Preview in apps / Save) + History/Revert + Download/Import, translatable, RTL: http://127.0.0.1:8765/light.html and /dark.html
 ```
 
+Every pull request is checked, whatever branch it goes to (`.github/workflows/pr-checks.yml`): the build, the tokens,
+contrast, and whether `dist/` is what the build makes. Pictures of the preview before and after are in the report
+"pictures" of the run. A problem a pull request adds rejects it; what was there before is only listed. How to run the
+checks on your own computer: the README of [TitanEd/.github](https://github.com/TitanEd/.github).
+
 | Folder | Purpose |
 |--------|---------|
 | `paragon/tokens/src/core/global/` | Radius, spacing, typography (Phase 1 shared) |
